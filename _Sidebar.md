@@ -1,1 +1,0 @@
-The sidebar 2 is something newasdf
