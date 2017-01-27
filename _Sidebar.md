@@ -1,1 +1,1 @@
-sidebar_1
+The sidebar 2 is something new
